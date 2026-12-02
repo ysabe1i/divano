@@ -5,7 +5,7 @@ A mobile app prototype for tracking inventory, incoming and outgoing shipments a
 **UI/UX design and frontend:** Anoucshka Sison
 
 **Live preview:** https://ysabe1i.github.io/divano/ (best viewed at phone size)
-**Design file:** add your Figma link here
+**Design file:** [Divano UI/UX in Figma](https://www.figma.com/design/3CnR5KjMUjq63JKRSErKUr/ADET?node-id=56-1346)
 
 > This is a frontend prototype. There is no backend: the login does not check credentials, and the inventory, shipments and transactions are sample data written into the code. It is meant to show the interface design and the screen flow.
 
